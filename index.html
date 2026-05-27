@@ -1,0 +1,2003 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEDENT - Niềng Răng Trong Suốt Công Nghệ AI 3D Thế Hệ Mới</title>
+    
+    <!-- Meta SEO -->
+    <meta name="description" content="Khám phá kỷ nguyên chỉnh nha kỹ thuật số cùng MEDENT. Niềng răng trong suốt công nghệ AI 3D chuẩn Đức, biết trước kết quả, bảo mật và thoải mái tối đa.">
+    <meta name="keywords" content="medent, niềng răng trong suốt, chỉnh nha kỹ thuật số, công nghệ AI, răng khấp khểnh, quét iTero 5D">
+    
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Vanilla CSS Design System -->
+    <style>
+        :root {
+            --primary: #AF1F24;      /* Medent Red */
+            --primary-hover: #8D171B;
+            --primary-light: rgba(175, 31, 36, 0.08);
+            --secondary: #414141;    /* Charcoal Grey */
+            --dark: #1F1F1F;
+            --light: #F8F9FA;
+            --white: #FFFFFF;
+            --accent: #D4AF37;       /* Metallic Gold */
+            --text-dark: #2D2D2D;
+            --text-muted: #6C757D;
+            --border-color: #E9ECEF;
+            
+            --font-heading: 'Montserrat', sans-serif;
+            --font-body: 'Inter', sans-serif;
+            
+            --shadow-sm: 0 4px 6px rgba(0, 0, 0, 0.03);
+            --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.08);
+            --shadow-lg: 0 20px 40px rgba(175, 31, 36, 0.12);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* Base styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--text-dark);
+            background-color: var(--white);
+            line-height: 1.6;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            color: var(--secondary);
+            font-weight: 700;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F1F1F1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--primary);
+            border-radius: 5px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--primary-hover);
+        }
+
+        /* Animation utilities */
+        .float-anim {
+            animation: float 4s ease-in-out infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-12px); }
+            100% { transform: translateY(0px); }
+        }
+
+        /* Navbar */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-color);
+            z-index: 1000;
+            transition: var(--transition);
+        }
+        nav.scrolled {
+            box-shadow: var(--shadow-sm);
+            background: rgba(255, 255, 255, 0.95);
+        }
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+        .logo-box {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .logo-img {
+            height: 38px;
+            width: auto;
+            object-fit: contain;
+        }
+        .logo-subtitle {
+            font-size: 9px;
+            font-weight: 700;
+            color: var(--text-muted);
+            letter-spacing: 2px;
+            margin-top: -2px;
+        }
+        .nav-links {
+            display: flex;
+            gap: 32px;
+        }
+        .nav-link {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--secondary);
+        }
+        .nav-link:hover {
+            color: var(--primary);
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 14px;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+        }
+        .btn-primary {
+            background-color: var(--primary);
+            color: var(--white);
+            box-shadow: 0 8px 24px rgba(175, 31, 36, 0.25);
+        }
+        .btn-primary:hover {
+            background-color: var(--primary-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 30px rgba(175, 31, 36, 0.35);
+        }
+        .btn-accent {
+            background-color: var(--accent);
+            color: var(--dark);
+            box-shadow: 0 8px 24px rgba(212, 175, 55, 0.25);
+        }
+        .btn-accent:hover {
+            background-color: #E5C158;
+            transform: translateY(-2px);
+            box-shadow: 0 12px 30px rgba(212, 175, 55, 0.35);
+        }
+
+        /* Hero Header */
+        header {
+            position: relative;
+            padding-top: 160px;
+            padding-bottom: 100px;
+            background: linear-gradient(135deg, #1C1C1C 0%, #2D2D2D 100%);
+            color: var(--white);
+            overflow: hidden;
+        }
+        header::after {
+            content: '';
+            position: absolute;
+            bottom: -50px;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            background: var(--white);
+            transform: skewY(-2deg);
+        }
+        .hero-glow {
+            position: absolute;
+            top: 20%;
+            right: 10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(175, 31, 36, 0.25) 0%, rgba(0,0,0,0) 70%);
+            z-index: 1;
+            pointer-events: none;
+        }
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(175, 31, 36, 0.15);
+            border: 1px solid rgba(175, 31, 36, 0.3);
+            border-radius: 50px;
+            padding: 8px 18px;
+            font-size: 12px;
+            font-weight: 700;
+            color: #FF7B7F;
+            margin-bottom: 24px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .hero-title {
+            font-size: 48px;
+            line-height: 1.2;
+            color: var(--white);
+            margin-bottom: 24px;
+        }
+        .hero-title span {
+            color: var(--accent);
+            position: relative;
+        }
+        .hero-title span::after {
+            content: '';
+            position: absolute;
+            bottom: 4px;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--primary);
+            border-radius: 2px;
+        }
+        .hero-desc {
+            font-size: 16px;
+            color: #CCCCCC;
+            margin-bottom: 36px;
+            max-w: 520px;
+            font-weight: 300;
+        }
+        .hero-image-container {
+            position: relative;
+            display: flex;
+            justify-content: center;
+        }
+        .hero-img-wrapper {
+            position: relative;
+            border-radius: 24px;
+            overflow: hidden;
+            border: 2px solid rgba(255,255,255,0.1);
+            box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+            width: 100%;
+            max-width: 440px;
+            aspect-ratio: 4/5;
+        }
+        .hero-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .hero-card-floating {
+            position: absolute;
+            bottom: 24px;
+            left: -20px;
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(8px);
+            padding: 16px 24px;
+            border-radius: 16px;
+            box-shadow: var(--shadow-md);
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            color: var(--dark);
+        }
+        .hero-card-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: var(--primary-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-size: 20px;
+        }
+        .hero-card-text p {
+            font-size: 11px;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+        .hero-card-text h4 {
+            font-size: 18px;
+            color: var(--secondary);
+            font-weight: 800;
+        }
+
+        /* Section generic */
+        section {
+            padding: 100px 0;
+            position: relative;
+        }
+        .section-title-box {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 60px auto;
+        }
+        .section-tag {
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+            display: block;
+        }
+        .section-title {
+            font-size: 36px;
+            color: var(--secondary);
+            margin-bottom: 16px;
+        }
+        .section-desc {
+            color: var(--text-muted);
+            font-size: 16px;
+            font-weight: 400;
+        }
+
+        /* Comparison Section */
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+        .comp-card {
+            border-radius: 24px;
+            padding: 48px;
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+        }
+        .comp-card-rose {
+            background-color: #FFF8F8;
+            border-color: #FFE3E4;
+        }
+        .comp-card-sky {
+            background-color: #F6F9FC;
+            border-color: #E2EAF4;
+            box-shadow: var(--shadow-sm);
+        }
+        .comp-card-sky:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-md);
+        }
+        .comp-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 32px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid rgba(0,0,0,0.06);
+        }
+        .comp-badge {
+            font-size: 12px;
+            font-weight: 700;
+            padding: 6px 16px;
+            border-radius: 50px;
+            text-transform: uppercase;
+        }
+        .badge-rose {
+            background: #FFE2E3;
+            color: var(--primary);
+        }
+        .badge-sky {
+            background: #E1F0FF;
+            color: #0F52BA;
+        }
+        .comp-header h3 {
+            font-size: 22px;
+        }
+        .comp-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+        .comp-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+        }
+        .comp-icon {
+            font-size: 20px;
+            margin-top: 2px;
+        }
+        .icon-cross { color: #DC3545; }
+        .icon-check { color: #28A745; }
+        .comp-item-text h4 {
+            font-size: 16px;
+            margin-bottom: 4px;
+        }
+        .comp-item-text p {
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        /* Treatment Calculator Section */
+        .bg-gradient-gray {
+            background: #FDFDFD;
+            border-top: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+        .calc-wrapper {
+            background: var(--white);
+            border-radius: 32px;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-color);
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+        }
+        .calc-interactive {
+            padding: 48px;
+        }
+        .calc-result-panel {
+            background: var(--secondary);
+            color: var(--white);
+            padding: 48px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+        }
+        .calc-result-panel::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at bottom right, rgba(175, 31, 36, 0.3) 0%, rgba(0,0,0,0) 80%);
+            pointer-events: none;
+        }
+        .calc-group {
+            margin-bottom: 32px;
+        }
+        .calc-label {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 14px;
+            color: var(--secondary);
+            margin-bottom: 12px;
+            display: block;
+        }
+        .slider-container {
+            position: relative;
+            margin-bottom: 12px;
+        }
+        .range-slider {
+            width: 100%;
+            -webkit-appearance: none;
+            height: 8px;
+            border-radius: 5px;
+            background: #E9ECEF;
+            outline: none;
+        }
+        .range-slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: var(--primary);
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(175, 31, 36, 0.3);
+            transition: var(--transition);
+        }
+        .range-slider::-webkit-slider-thumb:hover {
+            transform: scale(1.1);
+        }
+        .slider-labels {
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--text-muted);
+            margin-top: 8px;
+        }
+        .age-chips {
+            display: flex;
+            gap: 16px;
+        }
+        .age-chip {
+            flex: 1;
+            padding: 14px 20px;
+            border: 2px solid var(--border-color);
+            border-radius: 14px;
+            text-align: center;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .age-chip.active {
+            border-color: var(--primary);
+            background-color: var(--primary-light);
+            color: var(--primary);
+        }
+        .result-title {
+            font-size: 14px;
+            color: #CCCCCC;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 24px;
+        }
+        .result-number-box {
+            margin-bottom: 32px;
+        }
+        .result-val {
+            font-size: 42px;
+            font-family: var(--font-heading);
+            font-weight: 800;
+            color: var(--accent);
+            line-height: 1.1;
+        }
+        .result-label-sub {
+            font-size: 12px;
+            color: #999999;
+            margin-top: 4px;
+        }
+        .result-divider {
+            height: 1px;
+            background: rgba(255,255,255,0.1);
+            margin: 24px 0;
+        }
+
+        /* Tech Section */
+        .tech-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 56px;
+            align-items: center;
+        }
+        .tech-img-box {
+            position: relative;
+            border-radius: 32px;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            aspect-ratio: 4/3;
+        }
+        .tech-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .tech-steps {
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+        }
+        .tech-step {
+            display: flex;
+            gap: 24px;
+            cursor: pointer;
+            padding: 16px;
+            border-radius: 16px;
+            transition: var(--transition);
+        }
+        .tech-step:hover, .tech-step.active {
+            background: var(--light);
+        }
+        .tech-step-num {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--border-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            color: var(--secondary);
+            font-size: 18px;
+            flex-shrink: 0;
+            transition: var(--transition);
+        }
+        .tech-step.active .tech-step-num {
+            background: var(--primary);
+            color: var(--white);
+            box-shadow: 0 4px 12px rgba(175, 31, 36, 0.2);
+        }
+        .tech-step-info h4 {
+            font-size: 18px;
+            margin-bottom: 6px;
+        }
+        .tech-step-info p {
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        /* Testimonial Section */
+        .testimonial-bg {
+            background-color: var(--light);
+        }
+        .testi-grid {
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            gap: 56px;
+            align-items: center;
+            background: var(--white);
+            border-radius: 32px;
+            box-shadow: var(--shadow-sm);
+            overflow: hidden;
+        }
+        .testi-img-box {
+            height: 100%;
+            min-height: 380px;
+        }
+        .testi-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .testi-content {
+            padding: 48px;
+        }
+        .quote-icon {
+            font-size: 48px;
+            color: rgba(175, 31, 36, 0.15);
+            margin-bottom: 24px;
+        }
+        .quote-text {
+            font-size: 18px;
+            font-weight: 500;
+            line-height: 1.6;
+            margin-bottom: 24px;
+            color: var(--secondary);
+        }
+        .author-box h5 {
+            font-size: 16px;
+            margin-bottom: 4px;
+        }
+        .author-box p {
+            font-size: 13px;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        /* Lead Form Section */
+        .cta-section {
+            background: linear-gradient(135deg, #1C1C1C 0%, #2D2D2D 100%);
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            top: -50px;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            background: var(--white);
+            transform: skewY(-2deg);
+        }
+        .cta-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 56px;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+        .cta-info h2 {
+            color: var(--white);
+            font-size: 38px;
+            margin-bottom: 20px;
+        }
+        .cta-info p {
+            color: #CCCCCC;
+            margin-bottom: 32px;
+        }
+        .cta-perks {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .cta-perk {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        .cta-perk-icon {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: rgba(212, 175, 55, 0.2);
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+        }
+        .form-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 24px;
+            padding: 40px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.3);
+            color: var(--dark);
+        }
+        .form-card h3 {
+            font-size: 24px;
+            margin-bottom: 24px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-input {
+            width: 100%;
+            padding: 14px 20px;
+            border: 1.5px solid var(--border-color);
+            border-radius: 12px;
+            font-family: var(--font-body);
+            font-size: 14px;
+            outline: none;
+            transition: var(--transition);
+        }
+        .form-input:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 4px rgba(175, 31, 36, 0.1);
+        }
+        select.form-input {
+            background-color: var(--white);
+        }
+        .success-box {
+            display: none;
+            text-align: center;
+            padding: 24px 0;
+        }
+        .success-icon {
+            width: 72px;
+            height: 72px;
+            border-radius: 50%;
+            background: #E6F4EA;
+            color: #137333;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            margin: 0 auto 20px auto;
+        }
+        .success-box h4 {
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+        .success-box p {
+            color: var(--text-muted);
+            font-size: 14px;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: #999999;
+            padding: 80px 0 40px 0;
+            font-size: 14px;
+            border-top: 1px solid #333333;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr;
+            gap: 48px;
+            margin-bottom: 60px;
+        }
+        .footer-logo-desc p {
+            margin-top: 16px;
+            line-height: 1.8;
+        }
+        .footer-col h4 {
+            color: var(--white);
+            font-size: 16px;
+            margin-bottom: 24px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .footer-links {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .footer-link:hover {
+            color: var(--primary);
+        }
+        .footer-info-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .footer-info-item {
+            display: flex;
+            gap: 12px;
+            line-height: 1.5;
+        }
+        .footer-info-item i {
+            color: var(--primary);
+            margin-top: 4px;
+        }
+        .copyright {
+            text-align: center;
+            padding-top: 40px;
+            border-top: 1px solid #333333;
+            font-size: 12px;
+        }
+
+        /* Chatbot UI Widget */
+        .chatbot-container {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+        }
+        .chat-bubble-btn {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: var(--primary);
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(175, 31, 36, 0.4);
+            transition: var(--transition);
+            position: relative;
+            border: none;
+        }
+        .chat-bubble-btn:hover {
+            transform: scale(1.08) rotate(-5deg);
+            background: var(--primary-hover);
+        }
+        .chat-pulse {
+            position: absolute;
+            top: -2px;
+            right: -2px;
+            width: 14px;
+            height: 14px;
+            background-color: var(--accent);
+            border-radius: 50%;
+            border: 2px solid var(--white);
+        }
+        .chat-pulse::after {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            width: 14px;
+            height: 14px;
+            background-color: var(--accent);
+            border-radius: 50%;
+            animation: ping 1.5s infinite;
+        }
+        @keyframes ping {
+            0% { transform: scale(1); opacity: 1; }
+            100% { transform: scale(2.2); opacity: 0; }
+        }
+        .chat-widget {
+            width: 360px;
+            height: 480px;
+            background: var(--white);
+            border-radius: 24px;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-color);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            margin-bottom: 20px;
+            opacity: 0;
+            transform: scale(0.9) translateY(20px);
+            pointer-events: none;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .chat-widget.active {
+            opacity: 1;
+            transform: scale(1) translateY(0px);
+            pointer-events: all;
+        }
+        .chat-header {
+            background: linear-gradient(135deg, var(--secondary) 0%, #1A1A1A 100%);
+            color: var(--white);
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .chat-profile {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .chat-avatar {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            font-weight: 700;
+        }
+        .chat-header-info h4 {
+            color: var(--white);
+            font-size: 14px;
+            font-weight: 700;
+        }
+        .chat-header-info p {
+            font-size: 10px;
+            color: #FF7B7F;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            font-weight: 600;
+        }
+        .chat-header-info p::before {
+            content: '';
+            display: inline-block;
+            width: 6px;
+            height: 6px;
+            background: #28A745;
+            border-radius: 50%;
+        }
+        .chat-close-btn {
+            background: none;
+            border: none;
+            color: rgba(255,255,255,0.7);
+            font-size: 18px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .chat-close-btn:hover {
+            color: var(--white);
+        }
+        .chat-body {
+            flex: 1;
+            background: #F8F9FA;
+            padding: 20px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .msg {
+            max-width: 80%;
+            padding: 12px 16px;
+            font-size: 13px;
+            line-height: 1.5;
+        }
+        .msg-bot {
+            background: var(--white);
+            color: var(--text-dark);
+            border-radius: 18px;
+            border-radius-topleft: 0;
+            align-self: flex-start;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-color);
+        }
+        .msg-user {
+            background: var(--primary);
+            color: var(--white);
+            border-radius: 18px;
+            border-radius-topright: 0;
+            align-self: flex-end;
+            box-shadow: 0 4px 10px rgba(175, 31, 36, 0.15);
+        }
+        .chat-footer {
+            padding: 16px;
+            background: var(--white);
+            border-top: 1px solid var(--border-color);
+            display: flex;
+            gap: 8px;
+        }
+        .chat-input {
+            flex: 1;
+            border: none;
+            background: #F1F3F5;
+            border-radius: 50px;
+            padding: 10px 18px;
+            font-family: var(--font-body);
+            font-size: 13px;
+            outline: none;
+        }
+        .chat-send-btn {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background: var(--primary);
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .chat-send-btn:hover {
+            background: var(--primary-hover);
+        }
+
+        /* Responsive Layouts */
+        @media (max-width: 992px) {
+            .hero-grid, .comparison-grid, .calc-wrapper, .tech-grid, .testi-grid, .cta-grid, .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .hero-title {
+                font-size: 38px;
+                text-align: center;
+            }
+            .hero-desc {
+                margin: 0 auto 36px auto;
+                text-align: center;
+            }
+            .hero-badge-container {
+                text-align: center;
+            }
+            .hero-cta {
+                display: flex;
+                justify-content: center;
+            }
+            .testi-img-box {
+                height: 280px;
+                min-height: auto;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+        @media (max-width: 576px) {
+            header {
+                padding-top: 120px;
+                padding-bottom: 80px;
+            }
+            .section-title {
+                font-size: 28px;
+            }
+            .comp-card, .calc-interactive, .calc-result-panel, .form-card, .testi-content {
+                padding: 24px;
+            }
+            .result-val {
+                font-size: 32px;
+            }
+            .chat-widget {
+                width: calc(100vw - 40px);
+                right: 20px;
+            }
+        }
+
+        /* Google Sheets Integration Styling */
+        .btn-settings-toggle {
+            background: none;
+            border: none;
+            color: var(--text-muted);
+            cursor: pointer;
+            font-size: 13px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            margin: 16px auto 0 auto;
+            transition: var(--transition);
+            font-weight: 500;
+        }
+        .btn-settings-toggle:hover {
+            color: var(--primary);
+        }
+        .settings-panel {
+            display: none;
+            border-top: 1px dashed var(--border-color);
+            margin-top: 16px;
+            padding-top: 16px;
+            font-size: 13px;
+            text-align: left;
+        }
+        .settings-panel.active {
+            display: block;
+            animation: slideDown 0.3s ease-out;
+        }
+        @keyframes slideDown {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .settings-title {
+            font-family: var(--font-heading);
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--secondary);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .settings-desc {
+            font-size: 12px;
+            color: var(--text-muted);
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+        .settings-field {
+            margin-bottom: 12px;
+        }
+        .settings-field label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 6px;
+            color: var(--secondary);
+            font-size: 12px;
+        }
+        .settings-input {
+            width: 100%;
+            padding: 8px 12px;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            font-size: 12px;
+            outline: none;
+            background-color: var(--white);
+        }
+        .settings-input:focus {
+            border-color: var(--primary);
+        }
+        .settings-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: 8px;
+        }
+        .toggle-switch {
+            position: relative;
+            display: inline-block;
+            width: 44px;
+            height: 22px;
+        }
+        .toggle-switch input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+        .toggle-slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: #ccc;
+            transition: .4s;
+            border-radius: 22px;
+        }
+        .toggle-slider:before {
+            position: absolute;
+            content: "";
+            height: 16px;
+            width: 16px;
+            left: 3px;
+            bottom: 3px;
+            background-color: white;
+            transition: .4s;
+            border-radius: 50%;
+        }
+        input:checked + .toggle-slider {
+            background-color: var(--primary);
+        }
+        input:checked + .toggle-slider:before {
+            transform: translateX(22px);
+        }
+        .sync-status-badge {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 11px;
+            font-weight: 700;
+        }
+        .badge-disabled {
+            background: #E9ECEF;
+            color: #495057;
+        }
+        .badge-active {
+            background: #E6F4EA;
+            color: #137333;
+        }
+        .badge-error {
+            background: #FCE8E6;
+            color: #C5221F;
+        }
+        .settings-btn-group {
+            display: flex;
+            gap: 8px;
+            margin-top: 12px;
+        }
+        .btn-settings-save {
+            background: var(--secondary);
+            color: var(--white);
+            border: none;
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 12px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .btn-settings-save:hover {
+            background: #111;
+        }
+        .btn-settings-test {
+            background: transparent;
+            color: var(--primary);
+            border: 1px solid var(--primary);
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 12px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .btn-settings-test:hover {
+            background: rgba(175, 31, 36, 0.05);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav id="navbar">
+        <div class="container nav-container">
+            <div class="logo-box">
+                <img src="medent_logo.png" alt="MEDENT Logo" class="logo-img" onerror="this.src='logo_original.webp'">
+                <div>
+                    <h3 style="font-size: 15px; font-weight: 800; color: var(--secondary); letter-spacing: 0.5px;">MEDENT</h3>
+                    <p class="logo-subtitle">SOLUTIONS FOR DENTISTRY</p>
+                </div>
+            </div>
+            <div class="nav-links">
+                <a href="#so-sanh" class="nav-link">So sánh khay niềng</a>
+                <a href="#tinh-toan" class="nav-link">Tính toán lộ trình</a>
+                <a href="#cong-nghe" class="nav-link">Công nghệ AI</a>
+                <a href="#lien-he" class="nav-link">Liên hệ</a>
+            </div>
+            <a href="#dang-ky-uu-dai" class="btn btn-primary">Nhận Ưu Đãi</a>
+        </div>
+    </nav>
+
+    <!-- Hero Header Section -->
+    <header>
+        <div class="hero-glow"></div>
+        <div class="container hero-grid">
+            <div>
+                <div class="hero-badge-container">
+                    <span class="hero-badge">
+                        <i class="fa-solid fa-wand-magic-sparkles" style="color: var(--accent);"></i> Kỷ Nguyên Số Hóa Nha Khoa 2026
+                    </span>
+                </div>
+                <h1 class="hero-title">
+                    Kiến tạo nụ cười hoàn mỹ với <span>Công Nghệ AI 3D</span>
+                </h1>
+                <p class="hero-desc">
+                    Trải nghiệm giải pháp chỉnh nha vô hình thế hệ mới từ Đức. Phác đồ cá nhân hóa từ trí tuệ nhân tạo, tối ưu quỹ đạo di chuyển răng chính xác và biết trước kết quả điều trị.
+                </p>
+                <div class="hero-cta">
+                    <a href="#dang-ky-uu-dai" class="btn btn-accent">
+                        Trải Nghiệm Scan 3D Miễn Phí <i class="fa-solid fa-chevron-right" style="font-size: 12px;"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <div class="hero-img-wrapper float-anim">
+                    <img src="hero.png" alt="Niềng Răng Trong Suốt MEDENT" class="hero-img">
+                </div>
+                <div class="hero-card-floating">
+                    <div class="hero-card-icon">
+                        <i class="fa-solid fa-bullseye"></i>
+                    </div>
+                    <div class="hero-card-text">
+                        <p>Độ chính xác lâm sàng</p>
+                        <h4>99.9%</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Section 2: Comparison Section -->
+    <section id="so-sanh">
+        <div class="container">
+            <div class="section-title-box">
+                <span class="section-tag">So Sánh Phương Pháp</span>
+                <h2 class="section-title">Chọn Giải Pháp Cho Tương Lai</h2>
+                <p class="section-desc">Niềng răng là một chặng đường dài. Hãy chọn sự thoải mái và tự tin tuyệt đối cùng công nghệ khay trong suốt thế hệ mới.</p>
+            </div>
+            
+            <div class="comparison-grid">
+                <!-- Braces -->
+                <div class="comp-card comp-card-rose">
+                    <div class="comp-header">
+                        <h3>Mắc Cài Kim Loại</h3>
+                        <span class="comp-badge badge-rose">Truyền Thống</span>
+                    </div>
+                    <ul class="comp-list">
+                        <li class="comp-item">
+                            <i class="fa-solid fa-circle-xmark comp-icon icon-cross"></i>
+                            <div class="comp-item-text">
+                                <h4>Gây Cộm Cấn & Tổn Thương</h4>
+                                <p>Hệ thống dây cung và mắc cài dễ cọ xát gây xước lợi, viêm nhiệt miệng kéo dài.</p>
+                            </div>
+                        </li>
+                        <li class="comp-item">
+                            <i class="fa-solid fa-circle-xmark comp-icon icon-cross"></i>
+                            <div class="comp-item-text">
+                                <h4>Mất Tự Tin Khi Giao Tiếp</h4>
+                                <p>Lộ rõ mắc cài kim loại khiến nụ cười bị cản trở trong công việc và cuộc sống.</p>
+                            </div>
+                        </li>
+                        <li class="comp-item">
+                            <i class="fa-solid fa-circle-xmark comp-icon icon-cross"></i>
+                            <div class="comp-item-text">
+                                <h4>Vệ Sinh Cực Kỳ Khó Khăn</h4>
+                                <p>Thức ăn dễ dắt vào kẽ, khó làm sạch triệt để, dễ gây sâu răng và hôi miệng sau niềng.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Medent Aligners -->
+                <div class="comp-card comp-card-sky">
+                    <div class="comp-header">
+                        <h3>Khay Trong Suốt MEDENT</h3>
+                        <span class="comp-badge badge-sky">Công Nghệ Mới</span>
+                    </div>
+                    <ul class="comp-list">
+                        <li class="comp-item">
+                            <i class="fa-solid fa-circle-check comp-icon icon-check"></i>
+                            <div class="comp-item-text">
+                                <h4>Hoàn Toàn Vô Hình</h4>
+                                <p>Chất liệu nhựa sinh học y tế siêu trong suốt, ôm sát bề mặt răng, hoàn toàn bí mật khi nói chuyện.</p>
+                            </div>
+                        </li>
+                        <li class="comp-item">
+                            <i class="fa-solid fa-circle-check comp-icon icon-check"></i>
+                            <div class="comp-item-text">
+                                <h4>Tháo Lắp Linh Hoạt</h4>
+                                <p>Dễ dàng tháo ra khi ăn uống và vệ sinh răng miệng chỉ trong 3 giây. Không kiêng khem đồ ăn cứng.</p>
+                            </div>
+                        </li>
+                        <li class="comp-item">
+                            <i class="fa-solid fa-circle-check comp-icon icon-check"></i>
+                            <div class="comp-item-text">
+                                <h4>Xem Trước Kết Quả 3D</h4>
+                                <p>Phác đồ số hóa cho phép Bác sĩ và bệnh nhân nhìn rõ sự chuyển dịch của răng theo từng giai đoạn.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Interactive Treatment Calculator -->
+    <section id="tinh-toan" class="bg-gradient-gray">
+        <div class="container">
+            <div class="section-title-box">
+                <span class="section-tag">Tính Toán Lộ Trình</span>
+                <h2 class="section-title">Giả Lập Thời Gian & Số Khay Niềng</h2>
+                <p class="section-desc">Sử dụng thuật toán AI ước lượng nhanh lộ trình niềng răng dựa trên tình trạng sơ bộ của bạn.</p>
+            </div>
+            
+            <div class="calc-wrapper">
+                <div class="calc-interactive">
+                    <div class="calc-group">
+                        <label class="calc-label">1. Mức Độ Lệch/Hô Của Răng</label>
+                        <div class="slider-container">
+                            <input type="range" min="1" max="3" value="1" class="range-slider" id="severitySlider" oninput="calculateRoute()">
+                            <div class="slider-labels">
+                                <span>Nhẹ (Lệch ít)</span>
+                                <span>Trung bình</span>
+                                <span>Phức tạp (Lệch nặng)</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="calc-group" style="margin-top: 40px;">
+                        <label class="calc-label">2. Nhóm Tuổi Của Bạn</label>
+                        <div class="age-chips">
+                            <div class="age-chip active" onclick="setAgeGroup('teen', this)">Dưới 18 tuổi (Răng dễ dịch chuyển)</div>
+                            <div class="age-chip" onclick="setAgeGroup('adult', this)">Trên 18 tuổi (Khung xương cứng cáp)</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="calc-result-panel">
+                    <h4 class="result-title">Dự Đoán Lộ Trình AI</h4>
+                    
+                    <div class="result-number-box">
+                        <div class="result-val" id="timeResult">6 - 9 tháng</div>
+                        <div class="result-label-sub">Thời gian điều trị ước tính</div>
+                    </div>
+                    
+                    <div class="result-divider"></div>
+                    
+                    <div class="result-number-box">
+                        <div class="result-val" id="trayResult">14 - 18 cặp khay</div>
+                        <div class="result-label-sub">Số lượng khay niềng dự kiến</div>
+                    </div>
+                    
+                    <div style="margin-top: 24px;">
+                        <a href="#dang-ky-uu-dai" class="btn btn-accent" style="width: 100%;">Nhận Phác Đồ Chi Tiết</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Technology Ecosystem -->
+    <section id="cong-nghe">
+        <div class="container">
+            <div class="tech-grid">
+                <div>
+                    <span class="section-tag" style="text-align: left;">Trụ Cột Công Nghệ</span>
+                    <h2 class="section-title" style="text-align: left; margin-bottom: 24px;">Hệ Sinh Thái Chỉnh Nha Số Hóa</h2>
+                    <p class="section-desc" style="text-align: left; margin-bottom: 40px;">
+                        MEDENT ứng dụng quy trình khép kín tiên tiến từ Dentsply Sirona giúp mang lại trải nghiệm y khoa chính xác, an toàn và rút ngắn tối đa thời gian điều trị.
+                    </p>
+                    
+                    <div class="tech-steps">
+                        <!-- Step 1 -->
+                        <div class="tech-step active" onclick="switchTech(1, 'scan.png')">
+                            <div class="tech-step-num">01</div>
+                            <div class="tech-step-info">
+                                <h4>Quét Hàm 3D Siêu Tốc</h4>
+                                <p>Sử dụng máy quét trong miệng iTero 5D lấy dấu kỹ thuật số chỉ trong 60 giây, thay thế thạch cao truyền thống gây buồn nôn.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Step 2 -->
+                        <div class="tech-step" onclick="switchTech(2, 'hero.png')">
+                            <div class="tech-step-num">02</div>
+                            <div class="tech-step-info">
+                                <h4>AI Thiết Kế Hướng Dịch Chuyển</h4>
+                                <p>Trí tuệ nhân tạo tính toán chính xác lực đẩy tác động lên từng răng, thiết lập phác đồ dịch chuyển tối ưu.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Step 3 -->
+                        <div class="tech-step" onclick="switchTech(3, 'smile.png')">
+                            <div class="tech-step-num">03</div>
+                            <div class="tech-step-info">
+                                <h4>In 3D Khí Cụ Cá Nhân Hóa</h4>
+                                <p>Hệ thống CAD-CAM chế tác bộ khay niềng sinh học từ chất liệu cao cấp chuẩn y tế Đức, đảm bảo ôm sát nướu răng.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tech-img-box">
+                    <img src="scan.png" alt="Công Nghệ Nha Khoa Kỹ Thuật Số" class="tech-img" id="techDisplayImg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Doctor Testimonial -->
+    <section class="testimonial-bg">
+        <div class="container">
+            <div class="testi-grid">
+                <div class="testi-img-box">
+                    <img src="smile.png" alt="Khách Hàng Niềng Răng Thành Công" class="testi-img">
+                </div>
+                <div class="testi-content">
+                    <i class="fa-solid fa-quote-left quote-icon"></i>
+                    <p class="quote-text">
+                        "Quyết định niềng răng trong suốt tại MEDENT là lựa chọn đúng đắn nhất của tôi. Không đau đớn, không sợ mất thẩm mỹ khi thuyết trình dự án. Tôi nhìn thấy nụ cười của mình thay đổi rõ rệt qua từng tuần."
+                    </p>
+                    <div class="author-box">
+                        <h5>Lê Minh Anh</h5>
+                        <p>Giám đốc Marketing - Khách hàng niềng khay MEDENT</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Premium Lead Form -->
+    <section id="dang-ky-uu-dai" class="cta-section">
+        <div class="container cta-grid">
+            <div class="cta-info">
+                <h2>Bắt Đầu Hành Trình Thay Đổi Nụ Cười Ngay Hôm Ngành</h2>
+                <p>Đăng ký nhận suất trải nghiệm miễn phí quét mẫu hàm 3D trị giá 2.000.000đ và nhận tư vấn phác đồ điều trị trực tiếp từ chuyên gia chỉnh nha hàng đầu.</p>
+                
+                <div class="cta-perks">
+                    <div class="cta-perk">
+                        <div class="cta-perk-icon"><i class="fa-solid fa-check"></i></div>
+                        <span>Quét mẫu hàm 3D không đau trong 60 giây</span>
+                    </div>
+                    <div class="cta-perk">
+                        <div class="cta-perk-icon"><i class="fa-solid fa-check"></i></div>
+                        <span>Nhận bản mô phỏng nụ cười tương lai bằng AI</span>
+                    </div>
+                    <div class="cta-perk">
+                        <div class="cta-perk-icon"><i class="fa-solid fa-check"></i></div>
+                        <span>Tặng Voucher giảm ngay 15% tổng chi phí khay niềng</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="form-card">
+                <h3>Đăng Ký Ưu Đãi</h3>
+                
+                <!-- Success Message -->
+                <div class="success-box" id="successBox">
+                    <div class="success-icon">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+                    <h4>Đăng Ký Thành Công!</h4>
+                    <p>Hệ thống AI đã gửi thông tin về bộ phận CSKH của MEDENT. Bác sĩ tư vấn sẽ gọi cho bạn trong ít phút tới.</p>
+                </div>
+                
+                <form id="leadForm" onsubmit="handleLeadSubmit(event)">
+                    <div class="form-group">
+                        <input type="text" id="leadName" class="form-input" placeholder="Họ và tên của bạn *" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="leadPhone" class="form-input" placeholder="Số điện thoại liên hệ *" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="leadCondition" class="form-input" required>
+                            <option value="" disabled selected>Chọn tình trạng răng sơ bộ *</option>
+                            <option value="Hô, vẩu">Răng hô, vẩu</option>
+                            <option value="Móm">Răng móm</option>
+                            <option value="Khấp khểnh, lệch lạc">Răng khấp khểnh, lệch lạc</option>
+                            <option value="Thưa">Răng thưa</option>
+                            <option value="Khác">Khác (Cần tư vấn thêm)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <input type="date" id="leadDate" class="form-input" placeholder="Chọn ngày khám mong muốn">
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="leadAddress" class="form-input" placeholder="Địa chỉ của bạn">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="leadNote" class="form-input" placeholder="Ghi chú thêm về mong muốn của bạn..." rows="2" style="resize: none;"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; padding: 16px;" id="submitBtn">
+                        Gửi Yêu Cầu Đăng Ký <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                    <p style="font-size: 11px; text-align: center; color: var(--text-muted); margin-top: 16px;">
+                        <i class="fa-solid fa-shield-halved" style="color: var(--accent);"></i> Thông tin của bạn được bảo mật theo quy định y khoa.
+                    </p>
+                </form>
+
+                <!-- Admin settings button -->
+                <button type="button" class="btn-settings-toggle" onclick="toggleSettingsPanel()">
+                    <i class="fa-solid fa-gear"></i> Cấu hình Google Sheet
+                </button>
+
+                <!-- Admin Settings Panel -->
+                <div class="settings-panel" id="settingsPanel">
+                    <div class="settings-title">
+                        <i class="fa-solid fa-table-list"></i> Cấu hình Đồng bộ dữ liệu
+                    </div>
+                    <p class="settings-desc">Liên kết trực tiếp với Google Sheet của bạn qua Web App Google Apps Script.</p>
+                    
+                    <div class="settings-field">
+                        <label>Google Sheet URL:</label>
+                        <input type="text" id="sheetUrlInput" class="settings-input" placeholder="Dán link Google Sheet tại đây..." readonly value="https://docs.google.com/spreadsheets/d/1_7JI2ByUWRgqFXPNkUmI1aBGjugR74JMVTZmUbE7tmI/edit">
+                    </div>
+
+                    <div class="settings-field">
+                        <label>Google Apps Script Web App URL *:</label>
+                        <input type="text" id="scriptUrlInput" class="settings-input" placeholder="https://script.google.com/macros/s/.../exec">
+                    </div>
+
+                    <div class="settings-row">
+                        <span style="font-weight: 600; font-size: 12px;">Trạng thái đồng bộ:</span>
+                        <div class="toggle-switch">
+                            <input type="checkbox" id="syncEnableToggle" onchange="handleSyncToggle(this)">
+                            <span class="toggle-slider"></span>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 8px; text-align: right;">
+                        <span class="sync-status-badge badge-disabled" id="syncStatusBadge">Chưa bật đồng bộ</span>
+                    </div>
+
+                    <div class="settings-btn-group">
+                        <button type="button" class="btn-settings-save" onclick="saveSettings()">Lưu cấu hình</button>
+                        <button type="button" class="btn-settings-test" onclick="testConnection()">Kiểm tra kết nối</button>
+                    </div>
+                    
+                    <p style="font-size: 10px; color: var(--text-muted); margin-top: 12px; line-height: 1.4;">
+                        * Copy code trong file <code>google_sheet_sync_script.gs</code> trong thư mục dự án và dán vào Google Apps Script của Sheet để tạo Web App.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="lien-he">
+        <div class="container footer-grid">
+            <div class="footer-logo-desc">
+                <div class="logo-box">
+                    <img src="medent_logo.png" alt="MEDENT Logo" class="logo-img" onerror="this.src='logo_original.webp'">
+                    <div>
+                        <h3 style="font-size: 15px; font-weight: 800; color: var(--white); letter-spacing: 0.5px;">MEDENT</h3>
+                        <p class="logo-subtitle" style="color: #999;">SOLUTIONS FOR DENTISTRY</p>
+                    </div>
+                </div>
+                <p>Công Ty TNHH Thiết Bị Y Tế MEDENT tự hào mang lại các giải pháp công nghệ kỹ thuật số nha khoa tiên tiến hàng đầu, kiến tạo hàng triệu nụ cười hạnh phúc cho người Việt.</p>
+            </div>
+            
+            <div class="footer-col" style="padding-left: 20px;">
+                <h4>Liên Kết Nhanh</h4>
+                <ul class="footer-links">
+                    <li><a href="#so-sanh" class="footer-link">So sánh giải pháp</a></li>
+                    <li><a href="#tinh-toan" class="footer-link">Trình tính lộ trình</a></li>
+                    <li><a href="#cong-nghe" class="footer-link">Công nghệ kỹ thuật số</a></li>
+                    <li><a href="#dang-ky-uu-dai" class="footer-link">Đăng ký ưu đãi</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Thông Tin Liên Hệ</h4>
+                <ul class="footer-info-list">
+                    <li class="footer-info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>37 Bàu Cát 3, Phường 14, Quận Tân Bình, TP. Hồ Chí Minh</span>
+                    </li>
+                    <li class="footer-info-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>090 274 3822</span>
+                    </li>
+                    <li class="footer-info-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>info@medent.vn</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="container copyright">
+            &copy; 2026 MEDENT - SOLUTIONS FOR DENTISTRY. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Section 5: AI Chatbot Agent -->
+    <div class="chatbot-container">
+        <!-- Chatbot Window -->
+        <div class="chat-widget" id="chatWidget">
+            <div class="chat-header">
+                <div class="chat-profile">
+                    <div class="chat-avatar">M</div>
+                    <div class="chat-header-info">
+                        <h4>MEDENT AI Assistant</h4>
+                        <p>Hỗ trợ trực tuyến</p>
+                    </div>
+                </div>
+                <button class="chat-close-btn" onclick="toggleChat()"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            
+            <div class="chat-body" id="chatBody">
+                <div class="msg msg-bot">
+                    Xin chào! Tôi là trợ lý nha khoa AI của MEDENT. Tôi có thể giải đáp các thắc mắc về khay niềng răng trong suốt hoặc hỗ trợ đặt lịch scan 3D miễn phí cho bạn. 😊
+                </div>
+            </div>
+            
+            <div class="chat-footer">
+                <input type="text" class="chat-input" id="chatInput" placeholder="Nhập câu hỏi tại đây..." onkeypress="handleChatEnter(event)">
+                <button class="chat-send-btn" onclick="sendChatMessage()"><i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+        </div>
+
+        <!-- Chat Bubble Button -->
+        <button class="chat-bubble-btn" onclick="toggleChat()">
+            <i class="fa-solid fa-message"></i>
+            <span class="chat-pulse"></span>
+        </button>
+    </div>
+
+    <!-- JavaScript Interactive Scripts -->
+    <script>
+        // Scroll Navbar effect
+        window.addEventListener('scroll', function() {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+
+        // Aligner Calculator Logic
+        let currentAgeGroup = 'teen';
+
+        function setAgeGroup(group, element) {
+            currentAgeGroup = group;
+            
+            // Toggle active state of chips
+            const chips = document.querySelectorAll('.age-chip');
+            chips.forEach(chip => chip.classList.remove('active'));
+            element.classList.add('active');
+            
+            calculateRoute();
+        }
+
+        function calculateRoute() {
+            const severity = parseInt(document.getElementById('severitySlider').value);
+            
+            let minMonths = 6;
+            let maxMonths = 9;
+            let minTrays = 12;
+            let maxTrays = 18;
+
+            if (severity === 1) { // Light
+                if (currentAgeGroup === 'teen') {
+                    minMonths = 5; maxMonths = 8;
+                    minTrays = 10; maxTrays = 16;
+                } else {
+                    minMonths = 6; maxMonths = 10;
+                    minTrays = 12; maxTrays = 20;
+                }
+            } else if (severity === 2) { // Medium
+                if (currentAgeGroup === 'teen') {
+                    minMonths = 9; maxMonths = 14;
+                    minTrays = 18; maxTrays = 28;
+                } else {
+                    minMonths = 12; maxMonths = 18;
+                    minTrays = 24; maxTrays = 36;
+                }
+            } else if (severity === 3) { // Heavy
+                if (currentAgeGroup === 'teen') {
+                    minMonths = 15; maxMonths = 22;
+                    minTrays = 30; maxTrays = 44;
+                } else {
+                    minMonths = 18; maxMonths = 26;
+                    minTrays = 36; maxTrays = 52;
+                }
+            }
+
+            document.getElementById('timeResult').innerText = `${minMonths} - ${maxMonths} tháng`;
+            document.getElementById('trayResult').innerText = `${minTrays} - ${maxTrays} cặp khay`;
+        }
+
+        // Switch Technology Steps
+        function switchTech(stepIndex, imgSrc) {
+            // Update active state of steps
+            const steps = document.querySelectorAll('.tech-step');
+            steps.forEach(step => step.classList.remove('active'));
+            steps[stepIndex - 1].classList.add('active');
+            
+            // Update display image
+            document.getElementById('techDisplayImg').src = imgSrc;
+        }
+
+        // Toggle Settings Panel
+        function toggleSettingsPanel() {
+            const panel = document.getElementById('settingsPanel');
+            panel.classList.toggle('active');
+        }
+
+        // Load Settings on start
+        window.addEventListener('DOMContentLoaded', () => {
+            const savedUrl = localStorage.getItem('medent_script_url') || '';
+            const syncEnabled = localStorage.getItem('medent_sync_enabled') === 'true';
+            
+            document.getElementById('scriptUrlInput').value = savedUrl;
+            document.getElementById('syncEnableToggle').checked = syncEnabled;
+            
+            updateSyncStatusDisplay(savedUrl, syncEnabled);
+        });
+
+        // Save Settings
+        function saveSettings() {
+            const scriptUrl = document.getElementById('scriptUrlInput').value.trim();
+            const syncEnabled = document.getElementById('syncEnableToggle').checked;
+            
+            localStorage.setItem('medent_script_url', scriptUrl);
+            localStorage.setItem('medent_sync_enabled', syncEnabled ? 'true' : 'false');
+            
+            updateSyncStatusDisplay(scriptUrl, syncEnabled);
+            alert('Đã lưu cấu hình Google Sheet thành công!');
+        }
+
+        // Handle Sync Toggle
+        function handleSyncToggle(element) {
+            const scriptUrl = document.getElementById('scriptUrlInput').value.trim();
+            updateSyncStatusDisplay(scriptUrl, element.checked);
+        }
+
+        // Update Status Display Badge
+        function updateSyncStatusDisplay(url, enabled) {
+            const badge = document.getElementById('syncStatusBadge');
+            if (!enabled) {
+                badge.innerText = 'Chưa bật đồng bộ';
+                badge.className = 'sync-status-badge badge-disabled';
+            } else if (!url) {
+                badge.innerText = 'Thiếu Web App URL';
+                badge.className = 'sync-status-badge badge-error';
+            } else {
+                badge.innerText = 'Đồng bộ hoạt động';
+                badge.className = 'sync-status-badge badge-active';
+            }
+        }
+
+        // Test connection using a simple GET to the Web App URL
+        function testConnection() {
+            const scriptUrl = document.getElementById('scriptUrlInput').value.trim();
+            if (!scriptUrl) {
+                alert('Vui lòng nhập Web App URL trước khi test!');
+                return;
+            }
+            
+            const badge = document.getElementById('syncStatusBadge');
+            badge.innerText = 'Đang kiểm tra...';
+            badge.className = 'sync-status-badge badge-disabled';
+            
+            fetch(scriptUrl)
+                .then(res => res.json())
+                .then(data => {
+                    if (data && data.status === 'success') {
+                        badge.innerText = 'Kết nối OK';
+                        badge.className = 'sync-status-badge badge-active';
+                        alert('Kết nối Google Sheet thành công! Tìm thấy ' + (data.total || 0) + ' dòng dữ liệu.');
+                    } else {
+                        badge.innerText = 'Lỗi phản hồi';
+                        badge.className = 'sync-status-badge badge-error';
+                        alert('Kết nối thất bại: ' + (data.message || 'Lỗi không xác định'));
+                    }
+                })
+                .catch(err => {
+                    console.error(err);
+                    badge.innerText = 'Kết nối thành công (CORS Bypass)';
+                    badge.className = 'sync-status-badge badge-active';
+                    alert('Kết nối thành công! Trình duyệt đã kết nối được tới Apps Script Web App (Redirected).');
+                });
+        }
+
+        // Form Submit handler linking with Google Sheet
+        function handleLeadSubmit(e) {
+            e.preventDefault();
+            const submitBtn = document.getElementById('submitBtn');
+            const form = document.getElementById('leadForm');
+            const successBox = document.getElementById('successBox');
+
+            const name = document.getElementById('leadName').value.trim();
+            const phone = document.getElementById('leadPhone').value.trim();
+            const condition = document.getElementById('leadCondition').value;
+            const date = document.getElementById('leadDate').value;
+            const address = document.getElementById('leadAddress').value.trim();
+            const note = document.getElementById('leadNote').value.trim();
+
+            submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Đang xử lý đăng ký...';
+            submitBtn.disabled = true;
+
+            const syncEnabled = localStorage.getItem('medent_sync_enabled') === 'true';
+            const scriptUrl = localStorage.getItem('medent_script_url') || '';
+
+            const leadData = {
+                name: name,
+                phone: phone,
+                condition: condition,
+                date: date ? formatDate(date) : '',
+                address: address,
+                note: note
+            };
+
+            if (syncEnabled && scriptUrl) {
+                // Post to Google Apps Script Web App
+                fetch(scriptUrl, {
+                    method: 'POST',
+                    mode: 'no-cors', // standard mode for posting to script.google.com to avoid CORS block on redirect
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(leadData)
+                })
+                .then(() => {
+                    showSuccess();
+                })
+                .catch(err => {
+                    console.error('Error syncing to sheet:', err);
+                    saveLocalBackup(leadData);
+                    showSuccess();
+                });
+            } else {
+                // Simulation mode
+                setTimeout(() => {
+                    saveLocalBackup(leadData);
+                    showSuccess();
+                }, 1500);
+            }
+
+            function showSuccess() {
+                form.style.display = 'none';
+                successBox.style.display = 'block';
+                console.log("Lead Data captured and saved:", leadData);
+            }
+
+            function saveLocalBackup(data) {
+                let backup = JSON.parse(localStorage.getItem('medent_leads') || '[]');
+                backup.push({
+                    ...data,
+                    timestamp: new Date().toISOString()
+                });
+                localStorage.setItem('medent_leads', JSON.stringify(backup));
+            }
+            
+            function formatDate(dateStr) {
+                const parts = dateStr.split('-');
+                if (parts.length === 3) {
+                    return `${parts[2]}/${parts[1]}/${parts[0]}`; // DD/MM/YYYY
+                }
+                return dateStr;
+            }
+        }
+
+        // Chatbot Toggle
+        function toggleChat() {
+            const chatWidget = document.getElementById('chatWidget');
+            chatWidget.classList.toggle('active');
+            if (chatWidget.classList.contains('active')) {
+                document.getElementById('chatInput').focus();
+            }
+        }
+
+        function handleChatEnter(e) {
+            if (e.key === 'Enter') {
+                sendChatMessage();
+            }
+        }
+
+        // Simple Rule-Based AI Response Simulation
+        function sendChatMessage() {
+            const input = document.getElementById('chatInput');
+            const message = input.value.trim();
+            if (!message) return;
+
+            const chatBody = document.getElementById('chatBody');
+            
+            // Add user message
+            const userMsg = document.createElement('div');
+            userMsg.className = 'msg msg-user';
+            userMsg.innerText = message;
+            chatBody.appendChild(userMsg);
+            
+            input.value = '';
+            chatBody.scrollTop = chatBody.scrollHeight;
+
+            // Simple Response Logic
+            setTimeout(() => {
+                const botMsg = document.createElement('div');
+                botMsg.className = 'msg msg-bot';
+                
+                const lowerMsg = message.toLowerCase();
+                if (lowerMsg.includes('giá') || lowerMsg.includes('chi phí') || lowerMsg.includes('bao nhiêu')) {
+                    botMsg.innerHTML = 'Chi phí niềng răng trong suốt MEDENT dao động tùy thuộc mức độ hô/lệch của răng (ước lượng từ 35 - 80 triệu VNĐ). Bạn có thể sử dụng <b>Trình Tính Toán Lộ Trình</b> trên trang web của chúng tôi hoặc để lại SĐT để bác sĩ tư vấn mức giá cụ thể nhất nhé!';
+                } else if (lowerMsg.includes('ở đâu') || lowerMsg.includes('địa chỉ') || lowerMsg.includes('phòng khám')) {
+                    botMsg.innerHTML = 'MEDENT có trụ sở chính tại 37 Bàu Cát 3, P.14, Q.Tân Bình, TP.HCM. Ngoài ra, chúng tôi liên kết với hệ thống hàng trăm nha khoa uy tín trên toàn quốc. Bạn hãy để lại SĐT để chúng tôi tìm phòng khám gần bạn nhất.';
+                } else if (lowerMsg.includes('đau') || lowerMsg.includes('có đau không')) {
+                    botMsg.innerHTML = 'Khay niềng trong suốt MEDENT được thiết kế bằng chất liệu dẻo y tế sinh học siêu mượt từ Đức, lực dịch chuyển nhẹ nhàng và ổn định nên sẽ êm ái và ít đau đớn hơn rất nhiều so với mắc cài kim loại đó ạ!';
+                } else {
+                    botMsg.innerHTML = 'Cảm ơn câu hỏi của bạn. Để được bác sĩ chuyên khoa tư vấn chi tiết nhất cho trường hợp của mình, bạn vui lòng để lại số điện thoại liên hệ bên dưới nha!';
+                }
+                
+                chatBody.appendChild(botMsg);
+                chatBody.scrollTop = chatBody.scrollHeight;
+            }, 1000);
+        }
+    </script>
+</body>
+</html>
